@@ -1,6 +1,5 @@
-from math import ceil, pi, tanh, sqrt, exp, sin
-from random import uniform, randint
-import time
+from math import ceil, pi, tanh, sqrt, exp
+from random import uniform
 #Final 2: CE loss and adam optimizer, and rework Trainer to handle it
 def softmax(logits):
     new_logits = []
@@ -359,26 +358,3 @@ class Trainer:
             batch_error = sum(errors) / len(errors)
             if print_error:
                 print(f"Error for Epoch {epoch + 1}: {batch_error}")
-# [[INeurons], [Hnuerons, Hnuerons],  [Onuerons]]. Train format for neurons
-# Test
-start = time.perf_counter()
-T = Info()
-i = InputNeuron(T, 1)
-ii = InputNeuron(T, 1)
-i1 = [HiddenNeuron(T, 1, activation = gelu()) for _ in range(3)]
-i2 = [HiddenNeuron(T, 2, activation = gelu()) for _ in range(5)]
-levy = OutputNeuron(T, activation = sig())
-T.xavier()
-#T.residual(levy, levy) #Cyclic?
-dataset = [
-    [[0,0], [0,1], [1,0], [1,1]],
-    [[0], [1], [1], [0]]
-]
-t = Trainer(T, dataset, optimizer = SGD(), lr = 0.5)
-t.train(500, 2)
-for inp in dataset[0]:
-    T.inputs([inp[0], inp[1]])
-    out = T.outputs()[0]
-    print(f"{inp[0]},{inp[1]}: {out}")
-end = time.perf_counter()
-print(f"Time: {end - start}s")
