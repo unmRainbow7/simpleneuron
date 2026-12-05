@@ -814,6 +814,7 @@ print(T._hidden_MT)
 - **Remember the Softmax Warning(scroll up)**
 - Trainer Updates Output neurons(Creation order) first, then Updates Hidden neurons(reversed creation order)
 - To better understand this project, Read the code!
+
 **Architecture Puzzle:** `Info` can _implicitly_ create a **Reactive Directed Acyclic Graph** with Cyclic residual connections without a `Graph` nor `Connector` class. How can `Info` do that?
 
 # Changelog
