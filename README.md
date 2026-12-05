@@ -812,10 +812,13 @@ print(T._hidden_MT)
 - **Remember to call .refresh() when changing something inside an Info Object(except ._hidden_inputs, change the neuron inputs directly then call .refresh())**
 - **Instances:** Remember that `activation`, `loss` and `optimizer` parameters accept instances(so `__init__` can work)
 - **Remember the Softmax Warning(scroll up)**
+- Trainer Updates Output neurons(Creation order) first, then Updates Hidden neurons(reversed creation order)
+- To better understand this project, Read the code!
 **Architecture Puzzle:** `Info` can _implicitly_ create a **Reactive Directed Acyclic Graph** with Cyclic residual connections without a `Graph` nor `Connector` class. How can `Info` do that?
 
 # Changelog
 1. **v1.0.0:** `simpleneuron` release.
+2. **v1.1.0:** Made `Trainer` loss value messages when `print_error` is active more detailed
 
 # License
 MIT
