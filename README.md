@@ -820,6 +820,7 @@ print(T._hidden_MT)
 # Changelog
 1. **v1.0.0:** `simpleneuron` release.
 2. **v1.1.0:** Made `Trainer` loss value messages when `print_error` is active more detailed
+3. **v1.2.0:** Sped up `.inputs()` and done% accurate
 
 # License
 MIT
