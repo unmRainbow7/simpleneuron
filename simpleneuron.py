@@ -361,4 +361,4 @@ class Trainer:
                 boff += ptb
             batch_error = sum(errors) / len(errors)
             if print_error:
-                print(f"Error for Epoch {epoch + 1}({(epoch / epochs) * 100:.10f}% done):\n{batch_error}\n")
+                print(f"Error for Epoch {epoch + 1}({((epoch + 1) / epochs) * 100:.10f}% done):\n{batch_error}\n")
