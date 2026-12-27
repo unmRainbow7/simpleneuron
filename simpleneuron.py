@@ -53,7 +53,11 @@ class Info:
         return outs
     def inputs(self, inputss):
         for id, iN in enumerate(self._input_instances):
-            iN.change_input(inputss[id])
+            number = inputss[id]
+            index = iN.index
+            iN.num = number
+            self._inputs[index] = number
+        self.refresh()
 #ActivationS
 class NACT:
     def __call__(self,x):
