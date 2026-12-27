@@ -13,7 +13,7 @@ Lets get into the details,  ***not a module btw***
 2. **Difference:** My project works with **Individual Neurons**, not entire layers
 3. **Extending:** **You can make your own activation, loss and optimizer classes and my project will accept it!** *more on that later*
 4. **No external dependencies:** The only dependencies are `math` and `random`
-5. **Minimal:** I dont know what _minimal_ is but this is **360** lines long(including comments)
+5. **Minimal:** I dont know what _minimal_ is but this is **364** lines long(including comments)
 
 **Lets get started on the docs now**. _where do i start?_
 
