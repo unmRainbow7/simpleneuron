@@ -1,3 +1,46 @@
+# Quickstart(XOR)
+```python
+# Assuming simpleneuron is above
+# Creating a 2-4-1 network
+network = Info()
+i = [InputNeuron(network) for _ in range(2)]
+h = [HiddenNeuron(network, 1, activation = gelu()) for _ in range(4)]
+o = OutputNeuron(network, activation = sig())
+network.xavier()
+TD = [
+    [[0,0],[0,1],[1,0],[1,1]],
+    [[0],[1],[1],[0]]
+]
+trainer = Trainer(network, TD, loss = MSE(), optimizer = SGD(), lr = 0.5)
+trainer.train(epochs = 100, batch_size = 4, print_error = False)
+# Testing!
+for x, expected in zip(TD[0], TD[1]):
+    network.inputs(x)
+    pred = network.outputs()[0]
+    print(f"Result for {x}")
+    print(f"Prediction: {pred} ({round(pred)})\nTrue: {expected[0]}")
+
+# A possible output:
+"""
+Result for [0, 0]
+Prediction: 0.5777575115729696 (1)
+True: 0
+
+Result for [0, 1]
+Prediction: 0.5228193455795921 (1)
+True: 1
+
+Result for [1, 0]
+Prediction: 0.5636961413671054 (1)
+True: 1
+
+Result for [1, 1]
+Prediction: 0.38200016649695984 (0)
+True: 0
+
+
+"""
+```
 # simpleneuron
 Wow.... _you're here!_ Anyways
 
