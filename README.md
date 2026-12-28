@@ -537,7 +537,7 @@ TD = [
 ]
 
 # Example
-t = Trainer(T, TD, MSE(), Adam(0.99, 0.8, 1e-6), 5e-8)
+t = Trainer(T, TD, MSE(), SGD(), 5e-8)
 ```
 ## Method: .train(epochs, batch_size, print_error)
 **Defaults: epochs = 100, batch_size = 32, print_error = False**
