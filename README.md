@@ -18,7 +18,7 @@ for x, expected in zip(TD[0], TD[1]):
     network.inputs(x)
     pred = network.outputs()[0]
     print(f"Result for {x}")
-    print(f"Prediction: {pred} ({round(pred)})\nTrue: {expected[0]}")
+    print(f"Prediction: {pred} ({round(pred)})\nTrue: {expected[0]}\n")
 
 # A possible output:
 """
