@@ -46,7 +46,7 @@ Wow.... _you're here!_ Anyways
 
 I made this, my project can **make ML easy but is slow**
 
-Lets get into the details,  ***not a module btw***
+Lets get into the details, View module on pypi at [simpleneuron](https://pypi.org/project/simpleneuron/0.1.0/)
 
 **VERY IMPORTANT: THIS IS SLOWER THAN OTHER ML PROJECTS DUE TO NOT USING MATRICES**
 
