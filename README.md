@@ -12,7 +12,7 @@ TD = [
     [[0],[1],[1],[0]]
 ]
 trainer = Trainer(network, TD, loss = MSE(), optimizer = SGD(), lr = 0.5)
-trainer.train(epochs = 100, batch_size = 4, print_error = False)
+trainer.train(epochs = 500, batch_size = 4, print_error = False)
 # Testing!
 for x, expected in zip(TD[0], TD[1]):
     network.inputs(x)
@@ -23,19 +23,19 @@ for x, expected in zip(TD[0], TD[1]):
 # A possible output:
 """
 Result for [0, 0]
-Prediction: 0.5777575115729696 (1)
+Prediction: 0.1481872286414934 (0)
 True: 0
 
 Result for [0, 1]
-Prediction: 0.5228193455795921 (1)
+Prediction: 0.9047692489041652 (1)
 True: 1
 
 Result for [1, 0]
-Prediction: 0.5636961413671054 (1)
+Prediction: 0.9218399471595469 (1)
 True: 1
 
 Result for [1, 1]
-Prediction: 0.38200016649695984 (0)
+Prediction: 0.09194332044613265 (0)
 True: 0
 
 
